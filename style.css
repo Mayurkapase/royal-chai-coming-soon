@@ -1,0 +1,187 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Inter:wght@300;400;500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at top left, #2a140a, #140805);
+  font-family: 'Inter', sans-serif;
+  color: #fff;
+  overflow: hidden;
+}
+
+.bg-orb {
+  position: absolute;
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+  filter: blur(120px);
+  opacity: 0.6;
+  z-index: 0;
+}
+
+.orb1 {
+  background: #c8a45d;
+  top: -80px;
+  left: -60px;
+}
+
+.orb2 {
+  background: #6b3b14;
+  bottom: -100px;
+  right: -80px;
+}
+
+.container {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.glass-card {
+  width: 100%;
+  max-width: 480px;
+  background: rgba(255, 239, 214, 0.1);
+  backdrop-filter: blur(18px);
+  border-radius: 22px;
+  padding: 42px 28px;
+  text-align: center;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+  border: 1px solid rgba(255,255,255,0.15);
+}
+
+.brand {
+  margin-bottom: 18px;
+}
+
+.logo {
+  font-family: 'Cinzel', serif;
+  font-size: 2.3rem;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, #e6c36a, #c89b3c);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.tagline {
+  font-size: 0.85rem;
+  color: #f0d9a3;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+}
+
+.headline {
+  font-size: 1.7rem;
+  margin: 20px 0 12px;
+  font-weight: 500;
+}
+
+.headline span {
+  color: #e6c36a;
+}
+
+.description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #f3e6c8;
+  margin-bottom: 22px;
+}
+
+.email-box {
+  margin-bottom: 18px;
+}
+
+.input-wrapper {
+  display: flex;
+  gap: 8px;
+  background: rgba(255,255,255,0.15);
+  padding: 6px;
+  border-radius: 50px;
+}
+
+input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 10px 14px;
+  border-radius: 50px;
+  background: transparent;
+  color: #fff;
+}
+
+input::placeholder {
+  color: #e8d7b0;
+}
+
+button {
+  padding: 10px 18px;
+  border-radius: 50px;
+  border: none;
+  background: linear-gradient(135deg, #e6c36a, #c89b3c);
+  color: #3b1f0f;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(230,195,106,0.3);
+}
+
+small {
+  display: block;
+  margin-top: 6px;
+  color: #9cffb5;
+  font-size: 0.8rem;
+}
+
+.launch-pill {
+  margin: 16px auto 10px;
+  display: inline-block;
+  padding: 6px 18px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #c89b3c, #e6c36a);
+  color: #3b1f0f;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  box-shadow: 0 0 15px rgba(230,195,106,0.6);
+}
+
+.socials {
+  margin-top: 14px;
+}
+
+.socials a {
+  margin: 0 10px;
+  font-size: 1.25rem;
+  color: #f0d9a3;
+  transition: 0.3s;
+}
+
+.socials a:hover {
+  color: #fff;
+  transform: scale(1.15);
+}
+
+@media (max-width: 480px) {
+  .glass-card {
+    padding: 34px 20px;
+  }
+
+  .headline {
+    font-size: 1.4rem;
+  }
+
+  .logo {
+    font-size: 2rem;
+  }
+}
